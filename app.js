@@ -48,7 +48,7 @@ render();
   function apply(theme) {
     const light = theme === 'light';
     document.documentElement.dataset.theme = light ? 'light' : 'dark';
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', light ? '#f2efdf' : '#333c43');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', light ? '#e9e9e4' : '#050505');
     for (const button of buttons) {
       const label = light ? 'Switch to dark mode' : 'Switch to light mode';
       button.setAttribute('aria-label', label);
